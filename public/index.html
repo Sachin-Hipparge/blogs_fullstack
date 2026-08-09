@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LEFT SIDE -->
+        <div class="form-container">
+
+            <h1>Create Blog</h1>
+
+            <form id="blogForm">
+
+                <label for="title">Blog Title:</label>
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter blog title"
+                    required
+                >
+
+                <label for="author">Blog Author:</label>
+
+                <input
+                    type="text"
+                    id="author"
+                    placeholder="Enter author name"
+                    required
+                >
+
+                <label for="content">Blog Content:</label>
+
+                <textarea
+                    id="content"
+                    placeholder="Write your blog..."
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+
+        <!-- RIGHT SIDE -->
+        <div class="blogs-container">
+
+            <h1>Blog Posts</h1>
+
+            <div id="blogs"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

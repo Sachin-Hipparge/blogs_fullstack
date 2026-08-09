@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS blogdb;
+
+USE blogdb;
+
+CREATE TABLE blogs(
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    author VARCHAR(100) NOT NULL,
+    content TEXT NOT NULL
+);
+
+CREATE TABLE comments(
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    comment TEXT NOT NULL,
+    blogId INT,
+    FOREIGN KEY (blogId) REFERENCES blogs(id)
+    ON DELETE CASCADE
+);
